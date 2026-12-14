@@ -4,11 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Luna 的悬浮小岛 · Château 3D</title>
-    <script type="module" crossorigin src="./assets/index-BN0DQ3Q0.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B60K74JC.css">
+    <script type="module" crossorigin src="./assets/index-BMrwBwm7.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bg86SVhG.css">
   </head>
   <body data-mood="morning">
     <div id="stage"></div>
+    <div id="assembly-step" class="assembly-step" hidden aria-live="polite"></div>
 
     <div id="loading">
       <div class="spinner"></div>
@@ -83,6 +84,7 @@
           <button data-camera="donjon">圆塔近景</button>
           <button data-camera="gallery">石桥视角</button>
           <button data-camera="diagonal">斜俯水映</button>
+          <button data-camera="assembly" id="assembly-btn">模块拼接</button>
         </div>
         <button id="reset-view" class="ghost">复位视角</button>
         <p class="hint">拖拽旋转 · 滚轮缩放 · 右键平移</p>
